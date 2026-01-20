@@ -1,0 +1,37 @@
+#api call for fetiching all data
+###
+GET http://127.0.0.1:8000/heros/
+Accept: application/json
+
+#api call for create datas
+###
+POST http://127.0.0.1:8000/heros/
+Content-Type: application/json
+
+{
+    "name":"spiderman",
+    "universe":"marvel",
+    "powers":"spider sense,flying"
+
+}
+
+#api call for retrieve on data
+###
+GET http://127.0.0.1:8000/heros/1/
+Accept: application/json
+
+#api call for delete
+###
+DELETE http://127.0.0.1:8000/heros/1/
+
+#api call for update
+###
+PUT http://127.0.0.1:8000/heros/2/
+
+{
+    "powers":"wall crawling,fly"
+}
+
+
+
+
